@@ -6,6 +6,24 @@ Template Post Type: page
 
 $works_items = [
   [
+    'name' => '崎永建設株式会社様',
+    'url'  => 'https://sakinagakensetsu.jp/',
+    'img'  => 'sakinaga.webp',
+    'tag'  => '建設',
+  ],
+  [
+    'name' => '株式会社ぜに屋本店様',
+    'url'  => 'https://zeniya-recruit.com/',
+    'img'  => 'zeniya.webp',
+    'tag'  => '採用',
+  ],
+  [
+    'name' => '株式会社HAKAchu Studio様',
+    'url'  => 'https://hakachu.com/',
+    'img'  => 'hakachu.webp',
+    'tag'  => 'BtoB',
+  ],
+  [
     'name' => 'ジャパンマーベラス様',
     'url'  => 'https://japanmarvelous.com/',
     'img'  => 'marvelous.webp',
