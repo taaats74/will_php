@@ -6,6 +6,12 @@ Template Post Type: page
 
 $works_items = [
   [
+    'name' => '一般社団法人福岡ビジネスイノベーション協会様',
+    'url'  => 'https://fukuokabia.com/',
+    'img'  => 'fukuokabia.webp',
+    'tag'  => 'BtoB',
+  ],
+  [
     'name' => '崎永建設株式会社様',
     'url'  => 'https://sakinagakensetsu.jp/',
     'img'  => 'sakinaga.webp',

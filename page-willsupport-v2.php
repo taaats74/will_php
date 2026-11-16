@@ -512,6 +512,18 @@
           <ul class="wsv2-works__list">
 
               <li class="wsv2-works__card">
+                <a href="https://fukuokabia.com/" class="wsv2-works__card-link" target="_blank" rel="noopener noreferrer" aria-label="一般社団法人福岡ビジネスイノベーション協会様のWebサイトを新しいタブで開く">
+                  <div class="wsv2-works__card-thumb">
+                    <img src="<?php echo get_template_directory_uri(); ?>/will-support-v2-assets/img/fukuokabia.webp" alt="一般社団法人福岡ビジネスイノベーション協会様 Webサイト制作実績" width="800" height="450" loading="lazy" decoding="async">
+                  </div>
+                  <div class="wsv2-works__card-body">
+                    <p class="wsv2-works__card-name">一般社団法人福岡ビジネスイノベーション協会様</p>
+                    <span class="wsv2-works__card-tag">BtoB</span>
+                  </div>
+                </a>
+              </li>
+
+              <li class="wsv2-works__card">
                 <a href="https://sakinagakensetsu.jp/" class="wsv2-works__card-link" target="_blank" rel="noopener noreferrer" aria-label="崎永建設株式会社様のWebサイトを新しいタブで開く">
                   <div class="wsv2-works__card-thumb">
                     <img src="<?php echo get_template_directory_uri(); ?>/will-support-v2-assets/img/sakinaga.webp" alt="崎永建設株式会社様 Webサイト制作実績" width="800" height="450" loading="lazy" decoding="async">
