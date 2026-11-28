@@ -2025,6 +2025,35 @@ body.wg2-loading {
   vertical-align: middle;
 }
 
+.wg2-plan__hours {
+  display: inline-block;
+  margin: 12px 0 0;
+  padding: 6px 20px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: #17394A;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.wg2-plan__hours small {
+  font-size: 0.75rem;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.wg2-plan__hours strong {
+  font-size: 1.6rem;
+  font-weight: 900;
+  margin: 0 2px;
+}
+.wg2-plan__hours--none {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  padding: 10px 20px;
+}
+
 .wg2-plan__body {
   padding: 24px 22px 28px;
 }
@@ -2370,6 +2399,11 @@ body.wg2-loading {
   line-height: 1.2;
   color: #17394A;
 }
+.wg2-plancard__hours {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #28849D;
+}
 .wg2-plancard__more {
   display: inline-flex;
   align-items: center;
@@ -2536,6 +2570,55 @@ body.wg2-modal-open {
 }
 .wg2-choose__flow p:last-child {
   margin-bottom: 0;
+}
+
+.wg2-hours {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wg2-hours__item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border: 1px solid #C0D5D8;
+  border-radius: 12px;
+  background: #F0F8F9;
+}
+
+.wg2-hours__text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.wg2-hours__name {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #17394A;
+}
+
+.wg2-hours__desc {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.wg2-hours__time {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #28849D;
+  white-space: nowrap;
+}
+.wg2-hours__time strong {
+  font-size: 1.4rem;
+  font-weight: 900;
+  margin: 0 2px;
 }
 
 .wg2-callout {

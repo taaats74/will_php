@@ -1082,6 +1082,38 @@
   }
 }
 
+.wg2-plan__hours {
+  display: inline-block;
+  margin: 12px 0 0;
+  padding: 6px 20px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: #17394A;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+
+  small {
+    font-size: 0.75rem;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+
+  strong {
+    font-size: 1.6rem;
+    font-weight: 900;
+    margin: 0 2px;
+  }
+
+  &--none {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+}
+
 .wg2-plan__body {
   padding: 24px 22px 28px;
 
@@ -1467,6 +1499,12 @@
     color: v.$navy;
   }
 
+  &__hours {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: v.$accent;
+  }
+
   // クリックできることが一目で分かるようボタン形状にする
   // （カード全体が <button> なので、これは見た目上のボタン）
   &__more {
@@ -1653,6 +1691,57 @@ body.wg2-modal-open {
     &:last-child {
       margin-bottom: 0;
     }
+  }
+}
+
+// 活用例モーダル：稼働時間の内訳
+.wg2-hours {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wg2-hours__item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border: 1px solid v.$border;
+  border-radius: 12px;
+  background: v.$bg-pale;
+}
+
+.wg2-hours__text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.wg2-hours__name {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: v.$navy;
+}
+
+.wg2-hours__desc {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.wg2-hours__time {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: v.$accent;
+  white-space: nowrap;
+
+  strong {
+    font-size: 1.4rem;
+    font-weight: 900;
+    margin: 0 2px;
   }
 }
 

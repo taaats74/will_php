@@ -188,7 +188,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
             <li>主要な取引先への依存度が高く、先細りに不安がある</li>
             <li>売上が、営業担当の人数と頑張りに比例している</li>
             <li>相見積になると価格で比べられ、技術や品質が伝わらない</li>
-            <li>新規開拓をやらなければと思うが、動ける人が社内にいない</li>
+            <li>社内リソースが足りず、マーケ施策が回せない</li>
           </ul>
           </div>
         </div>
@@ -269,11 +269,13 @@ if ( ! function_exists( 'wg2_icon' ) ) {
               </span>
             </div>
             <ul class="wg2-diagram__items">
-              <li><?php echo wg2_icon( 'check' ); ?><span>現状分析と、やることの計画づくり</span></li>
+              <li><?php echo wg2_icon( 'check' ); ?><span>現状分析と、施策の優先順位づけ</span></li>
+              <li><?php echo wg2_icon( 'check' ); ?><span>広告で、いま探している会社に届ける</span></li>
+              <li><?php echo wg2_icon( 'check' ); ?><span>SNSで、認知と信頼を積み上げる</span></li>
               <li><?php echo wg2_icon( 'check' ); ?><span>検索から見つけてもらう記事づくり</span></li>
               <li><?php echo wg2_icon( 'check' ); ?><span>問い合わせしやすいサイトへの改善</span></li>
-              <li><?php echo wg2_icon( 'check' ); ?><span>見込み客を追いかけて、商談につなげる</span></li>
-              <li><?php echo wg2_icon( 'check' ); ?><span>毎月の効果測定と改善</span></li>
+              <li><?php echo wg2_icon( 'check' ); ?><span>MAで見込み客を追いかけ、商談につなげる</span></li>
+              <li><?php echo wg2_icon( 'check' ); ?><span>毎月の効果測定と、施策の配分の見直し</span></li>
             </ul>
           </div>
         </div>
@@ -340,8 +342,9 @@ if ( ! function_exists( 'wg2_icon' ) ) {
         <div class="wg2-plans">
           <article class="wg2-plan">
             <div class="wg2-plan__head">
-              <h3 class="wg2-plan__name">設計プラン</h3>
+              <h3 class="wg2-plan__name">ライトプラン</h3>
               <p class="wg2-plan__price"><small>月額</small>10万円</p>
+              <p class="wg2-plan__hours wg2-plan__hours--none">分析と改善提案のみ</p>
             </div>
             <div class="wg2-plan__body">
               <p class="wg2-plan__catch">何が問題で、何をすべきかを明らかにします</p>
@@ -357,7 +360,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
               <p class="wg2-note">
                 ※実行は御社で行っていただきます<br>
                 　社内に動ける方がいる企業向けのプランです<br>
-                　実行までお任せいただく場合は、問い合わせプラン以上をご検討ください
+                　実行までお任せいただく場合は、スタンダードプラン以上をご検討ください
               </p>
             </div>
           </article>
@@ -365,47 +368,53 @@ if ( ! function_exists( 'wg2_icon' ) ) {
           <article class="wg2-plan wg2-plan--recommend">
             <div class="wg2-plan__head">
               <span class="wg2-plan__ribbon">★おすすめ</span>
-              <h3 class="wg2-plan__name">問い合わせプラン</h3>
+              <h3 class="wg2-plan__name">スタンダードプラン</h3>
               <p class="wg2-plan__price"><small>月額</small>30万円</p>
+              <p class="wg2-plan__hours"><small>稼働時間の目安</small>月<strong>40</strong>時間</p>
             </div>
             <div class="wg2-plan__body">
-              <p class="wg2-plan__catch">問い合わせが届く状態を、私たちがつくります</p>
-              <p class="wg2-plan__inherit">設計プランの内容すべて ＋</p>
+              <p class="wg2-plan__catch">月40時間を目安に、<br>施策の実行まで私たちが担います</p>
+              <p class="wg2-plan__inherit">ライトプランの内容すべて ＋</p>
               <ul class="wg2-checkitems wg2-plan__list">
-                <li>記事の企画・執筆・公開（本数の上限なし）</li>
-                <li>既存記事のリライト（本数の上限なし）</li>
-                <li>問い合わせ導線の改善</li>
-                <li>フォームの改善</li>
-                <li>サイト内テキストの修正</li>
-                <li>内部リンクの調整</li>
-                <li>計測環境の構築と運用</li>
+                <li>コンテンツSEO（記事の企画・執筆・リライト）</li>
+                <li>広告運用</li>
+                <li>SNS運用</li>
+                <li>サイト改修（導線・フォーム・文章の改善）</li>
+                <li>MAの構築・運用</li>
+                <li>集客施策の企画立案</li>
+                <li>計測環境の構築と運用改善全般</li>
                 <li>月次レポートと改善提案</li>
               </ul>
-              <p class="wg2-plan__punch"><?php echo wg2_icon( 'check-circle' ); ?><span>手を動かすのは、すべて私たちです</span></p>
+              <p class="wg2-plan__punch"><?php echo wg2_icon( 'check-circle' ); ?><span>優先度の高い施策から、着実に進めます</span></p>
             </div>
           </article>
 
           <article class="wg2-plan">
             <div class="wg2-plan__head">
-              <h3 class="wg2-plan__name">商談プラン</h3>
+              <h3 class="wg2-plan__name">プレミアムプラン</h3>
               <p class="wg2-plan__price"><small>月額</small>50万円</p>
+              <p class="wg2-plan__hours"><small>稼働時間の目安</small>月<strong>80</strong>時間</p>
             </div>
             <div class="wg2-plan__body">
-              <p class="wg2-plan__catch">届いた問い合わせを、商談まで育てます</p>
-              <p class="wg2-plan__inherit">問い合わせプランの内容すべて ＋</p>
+              <p class="wg2-plan__catch">月80時間を目安に、<br>複数の施策を同時に動かします</p>
+              <p class="wg2-plan__inherit">ライトプランの内容すべて ＋</p>
               <ul class="wg2-checkitems wg2-plan__list">
-                <li>MAツールの構築（構築費込み）</li>
-                <li>見込み客リストの管理・整理</li>
-                <li>メール配信によるナーチャリング</li>
-                <li>関心度の高い見込み客の抽出</li>
-                <li>営業へお渡しするタイミングの設計</li>
-                <li>商談化状況の分析と改善</li>
+                <li>コンテンツSEO（記事の企画・執筆・リライト）</li>
+                <li>広告運用</li>
+                <li>SNS運用</li>
+                <li>サイト改修（導線・フォーム・文章の改善）</li>
+                <li>MAの構築・運用</li>
+                <li>集客施策の企画立案</li>
+                <li>計測環境の構築と運用改善全般</li>
+                <li>月次レポートと改善提案</li>
               </ul>
-              <p class="wg2-plan__punch"><?php echo wg2_icon( 'check-circle' ); ?><span>追いかけるべき会社と、そのタイミングが分かります</span></p>
+              <p class="wg2-note">※スタンダードプランと同じ内容を、2倍の稼働時間を目安に進めます</p>
+              <p class="wg2-plan__punch"><?php echo wg2_icon( 'check-circle' ); ?><span>広告・SNS・MAまで、並行して手を打てます</span></p>
             </div>
           </article>
         </div>
-        <p class="wg2-note" style="text-align: center; margin-top: 24px;">最終更新日：<?php echo will_seo_updated_html(); ?></p>
+        <p class="wg2-note" style="text-align: center; margin-top: 24px;">※広告費（広告媒体へお支払いいただく費用）は、プラン料金に含まれません。</p>
+        <p class="wg2-note" style="text-align: center; margin-top: 8px;">最終更新日：<?php echo will_seo_updated_html(); ?></p>
 
         <!-- オプション -->
         <div class="wg2-option">
@@ -460,23 +469,26 @@ if ( ! function_exists( 'wg2_icon' ) ) {
         <div class="wg2-plancards">
           <button type="button" class="wg2-plancard" data-wg2-modal-open="wg2-modal-design">
             <span class="wg2-plancard__icon"><?php echo wg2_icon( 'clipboard' ); ?></span>
-            <span class="wg2-plancard__name">設計プラン</span>
+            <span class="wg2-plancard__name">ライトプラン</span>
             <span class="wg2-plancard__price">月10万円</span>
+            <span class="wg2-plancard__hours">分析と改善提案のみ</span>
             <span class="wg2-plancard__more">活用例を見る<?php echo wg2_icon( 'arrow-right' ); ?></span>
           </button>
 
           <button type="button" class="wg2-plancard wg2-plancard--recommend" data-wg2-modal-open="wg2-modal-inquiry">
             <span class="wg2-plancard__badge">★おすすめ</span>
             <span class="wg2-plancard__icon"><?php echo wg2_icon( 'mail' ); ?></span>
-            <span class="wg2-plancard__name">問い合わせプラン</span>
+            <span class="wg2-plancard__name">スタンダードプラン</span>
             <span class="wg2-plancard__price">月30万円</span>
+            <span class="wg2-plancard__hours">稼働時間の目安 月40時間</span>
             <span class="wg2-plancard__more">活用例を見る<?php echo wg2_icon( 'arrow-right' ); ?></span>
           </button>
 
           <button type="button" class="wg2-plancard" data-wg2-modal-open="wg2-modal-meeting">
             <span class="wg2-plancard__icon"><?php echo wg2_icon( 'briefcase' ); ?></span>
-            <span class="wg2-plancard__name">商談プラン</span>
+            <span class="wg2-plancard__name">プレミアムプラン</span>
             <span class="wg2-plancard__price">月50万円</span>
+            <span class="wg2-plancard__hours">稼働時間の目安 月80時間</span>
             <span class="wg2-plancard__more">活用例を見る<?php echo wg2_icon( 'arrow-right' ); ?></span>
           </button>
         </div>
@@ -513,64 +525,63 @@ if ( ! function_exists( 'wg2_icon' ) ) {
         <ol class="wg2-flow">
           <li class="wg2-flow__item">
             <span class="wg2-flow__period">1ヶ月目</span>
-            <h3 class="wg2-flow__title">分析と戦略設計</h3>
+            <h3 class="wg2-flow__title">分析と、施策の優先順位づけ</h3>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'list-checks' ); ?>やること</span>
-              <p>御社のサイトと同業他社を調べ、「どんな会社が、どんな言葉で探しているか」を洗い出します。数字を正しく見るための計測設定も、ここで整えます。</p>
+              <p>御社のサイトと同業他社を調べ、「どんな会社が、どこで、どんな言葉で探しているか」を洗い出します。そのうえで、広告・SNS・記事・サイト改修・メールのうち、どれから、どれだけの時間をかけて進めるかを決めます。数字を正しく見るための計測設定も、ここで整えます。</p>
             </div>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'trending-up' ); ?>見込める効果</span>
-              <p>何が足りていなかったのかが、はっきりします。実行計画にご合意いただいてから、次に進みます。</p>
+              <p>何が足りていなかったのか、どこに時間を使うべきかがはっきりします。実行計画にご合意いただいてから、次に進みます。</p>
             </div>
           </li>
 
           <li class="wg2-flow__item">
             <span class="wg2-flow__period">2〜3ヶ月目</span>
-            <h3 class="wg2-flow__title">導線の改修と、記事の制作開始</h3>
+            <h3 class="wg2-flow__title">早く効く施策から動かす</h3>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'list-checks' ); ?>やること</span>
-              <p>問い合わせフォームまでの導線を作り直し、伝わりにくいページの文章を整えます。並行して、記事の制作と公開を始めます。</p>
+              <p>問い合わせフォームまでの導線を作り直し、広告の配信を始めます。並行して、SNSの投稿と記事の制作も始めます。</p>
             </div>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'trending-up' ); ?>見込める効果</span>
-              <p>いま来ている訪問者からの問い合わせが、拾いやすくなります。導線の改善は、記事より早く効果が表れます。</p>
-              <p>一方、記事のほうはまだ数字が動きません。公開してすぐ検索の上位に出るわけではなく、評価が定まるまでに数ヶ月かかるためです。</p>
-              <p>ここで手を止めないことが、いちばん大事な期間です。</p>
+              <p>導線の改善と広告は、早い段階で問い合わせや反応につながりやすい施策です。「どの言葉・どの訴求に反応があるか」が、数字で分かりはじめます。</p>
+              <p>記事はまだ検索の上位に出ません。評価が定まるまでに、数ヶ月かかります。</p>
             </div>
           </li>
 
           <li class="wg2-flow__item">
             <span class="wg2-flow__period">4〜6ヶ月目</span>
-            <h3 class="wg2-flow__title">検索からの流入が動き始めます</h3>
+            <h3 class="wg2-flow__title">数字を見て、配分を組み替える</h3>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'list-checks' ); ?>やること</span>
-              <p>どの記事がどの言葉で読まれているかを毎月分析し、伸びている記事は書き足し、届いていない記事は書き直します。訪問者の動きを見ながら、導線の調整も続けます。</p>
+              <p>毎月の数字をもとに、反応のよい広告や投稿に時間を寄せ、成果の薄い打ち手は切り替えます。読まれはじめた記事は書き足し、届いていない記事は書き直します。問い合わせや名刺交換をした会社へ、メールで情報を届ける仕組みも整えます。</p>
             </div>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'trending-up' ); ?>見込める効果</span>
-              <p>公開した記事が検索結果に表示されはじめ、これまで接点のなかった会社が、サイトを訪れるようになります。</p>
-              <p>アクセス数の増加が、最初に表れる変化です。そこから少し遅れて、問い合わせという形になって表れます。</p>
+              <p>広告で分かった「反応する言葉」を、記事やサイトの文章に生かせます。</p>
+              <p>記事が検索結果に表示されはじめ、広告以外の入口が増えていきます。</p>
             </div>
           </li>
 
           <li class="wg2-flow__item">
             <span class="wg2-flow__period">6ヶ月目以降</span>
-            <h3 class="wg2-flow__title">問い合わせが入る状態へ</h3>
+            <h3 class="wg2-flow__title">広告だけに頼らない集客の柱をつくる</h3>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'list-checks' ); ?>やること</span>
-              <p>成果の出ているテーマを広げ、伸び悩む記事を作り直します。問い合わせの中身を見ながら、狙う相手そのものも調整します。</p>
+              <p>成果の出ているテーマや訴求を広げます。一度接点を持った会社へ定期的に情報を届け、関心が高まった会社を営業へお渡しします。問い合わせの中身を見ながら、狙う相手そのものも調整します。</p>
             </div>
             <div class="wg2-flow__block">
               <span class="wg2-flow__label"><?php echo wg2_icon( 'trending-up' ); ?>見込める効果</span>
-              <p>記事は消えません。増えるほど、入口が増えていきます。広告のように、止めた月にゼロへ戻ることもありません。</p>
-              <p>ここから先は、問い合わせの「数」だけでなく「質」を上げる段階に入ります。</p>
+              <p>記事やSNSの投稿は、積み上がるほど入口が増えていきます。広告に使う費用を絞っても、問い合わせが途切れにくくなります。</p>
+              <p>ここから先は、問い合わせの「数」だけでなく、「商談につながる質」を上げる段階に入ります。</p>
             </div>
           </li>
         </ol>
 
         <p class="wg2-note">
-          ※上記は一般的な進み方です。業種・競合の状況・現在のサイトの状態によって前後します。<br>
-          　成果をお約束するものではありませんが、うまくいかない場合は、その都度打ち手を変えていきます。
+          ※上記は一般的な進み方です。業種・競合の状況・現在のサイトの状態、ご契約のプランによって前後します。<br>
+          　施策の配分は毎月の打ち合わせで決めます。成果をお約束するものではありませんが、うまくいかない場合は、その都度打ち手を変えていきます。
         </p>
       </div>
     </section>
@@ -589,16 +600,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
           </figure>
 
           <div class="wg2-message__body">
-          <p>BtoBマーケティングで本当に重要なのは、問い合わせの「数」だけではありません。<br>どれだけ問い合わせを増やしても、お客様の温度感が低いものだと営業の成果も出づらく、売り上げにはつながらない。</p>
-          <p>一方で、自社のサービスを本当に必要としている企業から、一件の問い合わせが届く。その一件が商談になり、契約につながり、事業を大きく動かすこともあります。</p>
-          <p>ウィルが大切にしているのは、<strong>「問い合わせを増やすこと」ではなく、「商談につながる見込み客を生み出し、売上につなげること」</strong>です。</p>
-          <p>この考え方の根底にあるのが、10年以上にわたるBtoBマーケティングの経験です。</p>
-          <p>見込み客を集める仕組みづくりから、インサイドセールスの立ち上げ・マネジメントまで、マーケティングと営業の両方を経験してきたからこそ、<strong>集客だけではなく、その先の商談・売上まで見据えたマーケティング</strong>を設計できます。</p>
-          <p>そして、マーケティングでは「何をするか」だけでなく、<strong>「誰に、何を、どう伝えるか」</strong>も重要です。</p>
-          <p>目的やターゲットに合わせて伝えるべきメッセージを整理し、ターゲットに伝わる言葉と、直感的に価値が伝わるデザインに落とし込む。</p>
-          <p><strong>マーケティングを設計する力と、価値を伝える力。</strong></p>
-          <p>この2つを組み合わせることで、ただ集客するだけではなく、<strong>「伝わる」ことで「選ばれる」マーケティング</strong>をつくる。</p>
-          <p>それが、ウィルグローです。</p>
+          <p>BtoBマーケティングで大切なのは、問い合わせの「数」だけではありません。温度感の低い問い合わせをいくら増やしても、売上にはつながらないからです。ウィルが目指すのは、<strong>「商談につながる見込み客を生み出し、売上につなげること」</strong>です。マーケティングと営業の両方を10年以上経験してきたからこそ、<strong>集客の先にある商談・売上まで見据えて</strong>設計できます。そして、<strong>「誰に、何を、どう伝えるか」</strong>を整理し、伝わる言葉とデザインに落とし込む。<strong>「伝わる」ことで「選ばれる」マーケティング</strong>をつくる。それが、ウィルグローです。</p>
           </div>
         </div>
 
@@ -623,6 +625,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
           </div>
         </div>
 
+        <?php if ( false ) : // 「わたしたちで実践しています」は一旦非表示（2026-11-28） ?>
         <div class="wg2-facts">
           <h3 class="wg2-facts__title"><?php echo wg2_icon( 'bar-chart' ); ?>わたしたちで実践しています</h3>
           <ul class="wg2-facts__list">
@@ -632,6 +635,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
           </ul>
           <p class="wg2-facts__source">（すべて自社サイトの実数です／GA4・MAツールによる計測）</p>
         </div>
+        <?php endif; ?>
       </div>
     </section>
 
@@ -645,23 +649,14 @@ if ( ! function_exists( 'wg2_icon' ) ) {
 
         <div class="wg2-faq">
           <details class="wg2-faq__item">
-            <summary class="wg2-faq__q">記事は月に何本ですか？</summary>
-            <div class="wg2-faq__a">
-              <p>本数は決めていません。<br>ターゲットや狙うキーワードに合わせて必要な分だけ作成いたします。<br>目安としては全体で30記事〜40記事程度のケースが多いです。</p>
-              <p>私たちが大切にしているのは、書く量ではなく、公開したあとに何が起きたかを見て、記事の改善を続けることです。</p>
-              <p>読まれている記事は書き足す。届いていない記事は書き直す。<br>狙う言葉そのものを変えることもあります。<br>この繰り返しが、いちばん成果につながります。</p>
-              <p>本数を先に決めてしまうと、必要なときに手が打てないので、状況に応じて柔軟に対応します。</p>
-            </div>
-          </details>
-
-          <details class="wg2-faq__item">
             <summary class="wg2-faq__q">どこまでがプラン内で、どこからが別料金ですか？</summary>
             <div class="wg2-faq__a">
               <p>いまあるページに手を入れる作業はプラン内、新しくつくるものは別途お見積りのケースが多いです。</p>
               <table class="wg2-table">
                 <tbody>
-                  <tr><th scope="row">プラン内</th><td>記事の制作・書き直し／サイト内の文章修正／問い合わせ導線の改善／フォーム改善／内部リンクの調整／計測設定</td></tr>
+                  <tr><th scope="row">プラン内</th><td>記事の制作・書き直し／広告運用／SNS運用／サイト内の文章修正／問い合わせ導線の改善／フォーム改善／MAの構築・運用／計測設定</td></tr>
                   <tr><th scope="row">別途お見積り</th><td>新規ページ・LPの制作／撮影・動画／システム開発／サイトのリニューアル</td></tr>
+                  <tr><th scope="row">別途ご負担</th><td>広告費（広告媒体へお支払いいただく費用）</td></tr>
                 </tbody>
               </table>
               <p>実際には、御社のサイトの状態によって変わります。<br>別途お見積りとなる場合は、必ず事前に金額をお伝えし、ご了承いただいてから着手します。<br>知らないうちに費用が増えることはありません。</p>
@@ -672,10 +667,10 @@ if ( ! function_exists( 'wg2_icon' ) ) {
             <summary class="wg2-faq__q">成果が出るまで、どのくらいかかりますか？</summary>
             <div class="wg2-faq__a">
               <p>施策によって、表れる時期が違います。</p>
-              <p>問い合わせ導線の改善は、比較的早く効果が出ます。いまサイトに来ている方からの問い合わせを、拾いやすくするためです。</p>
-              <p>一方、記事は公開してすぐ検索の上位に出るわけではありません。評価が定まるまでに、数ヶ月かかります。</p>
-              <p>ご契約から4〜6ヶ月目ごろに検索からの訪問が増えはじめ、そこから少し遅れて、問い合わせという形で表れてきます。</p>
-              <p>業種や競合の状況によって前後します。<br>「今月中に問い合わせがほしい」という場合は、広告のほうが確実です。その旨も正直にお伝えします。</p>
+              <p>問い合わせ導線の改善と広告は、比較的早く効果が出ます。いまサイトに来ている方からの問い合わせを拾いやすくし、広告で新しい訪問者を呼び込むためです。</p>
+              <p>SNSは、投稿を続けるうちに、少しずつ反応が積み上がっていきます。</p>
+              <p>一方、記事は公開してすぐ検索の上位に出るわけではありません。評価が定まるまでに、数ヶ月かかります。ご契約から4〜6ヶ月目ごろに検索からの訪問が増えはじめ、そこから少し遅れて、問い合わせという形で表れてきます。</p>
+              <p>そのため、はじめは早く効く施策で反応を取りながら、時間のかかる施策を並行して育てていきます。業種や競合の状況によって前後します。</p>
             </div>
           </details>
 
@@ -696,8 +691,8 @@ if ( ! function_exists( 'wg2_icon' ) ) {
               <p>御社にお願いするのは、月に一度の打ち合わせと、事業のことを教えていただくことだけです。<br>記事を書くのも、サイトを直すのも、数字を見るのも私たちが行います。</p>
               <p>ご報告に専門用語は使いません。<br>決めていただくのは、方針だけです。</p>
               <p class="wg2-note">
-                ※設計プラン（月10万円）のみ、実行は御社で行っていただきます。<br>
-                　動ける方が社内にいない場合は、問い合わせプラン以上をお選びください。
+                ※ライトプラン（月10万円）のみ、実行は御社で行っていただきます。<br>
+                　動ける方が社内にいない場合は、スタンダードプラン以上をお選びください。
               </p>
             </div>
           </details>
@@ -754,7 +749,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
       <dialog class="wg2-modal" id="wg2-modal-design" aria-labelledby="wg2-modal-design-title">
         <div class="wg2-modal__inner">
           <div class="wg2-modal__head">
-            <h3 class="wg2-modal__title" id="wg2-modal-design-title"><?php echo wg2_icon( 'clipboard' ); ?>設計プラン｜月10万円</h3>
+            <h3 class="wg2-modal__title" id="wg2-modal-design-title"><?php echo wg2_icon( 'clipboard' ); ?>ライトプラン｜月10万円</h3>
             <button type="button" class="wg2-modal__close" data-wg2-modal-close aria-label="閉じる"><?php echo wg2_icon( 'close' ); ?></button>
           </div>
           <div class="wg2-modal__body wg2-choose__body">
@@ -784,7 +779,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
       <dialog class="wg2-modal" id="wg2-modal-inquiry" aria-labelledby="wg2-modal-inquiry-title">
         <div class="wg2-modal__inner">
           <div class="wg2-modal__head">
-            <h3 class="wg2-modal__title" id="wg2-modal-inquiry-title"><?php echo wg2_icon( 'mail' ); ?>問い合わせプラン｜月30万円</h3>
+            <h3 class="wg2-modal__title" id="wg2-modal-inquiry-title"><?php echo wg2_icon( 'mail' ); ?>スタンダードプラン｜月30万円</h3>
             <button type="button" class="wg2-modal__close" data-wg2-modal-close aria-label="閉じる"><?php echo wg2_icon( 'close' ); ?></button>
           </div>
           <div class="wg2-modal__body wg2-choose__body">
@@ -796,15 +791,47 @@ if ( ! function_exists( 'wg2_icon' ) ) {
                     <li>ホームページから問い合わせが、ほとんど来ていない</li>
                   </ul>
 
-                  <h4 class="wg2-choose__subtitle">使い方のイメージ</h4>
-                  <div class="wg2-choose__flow">
-                    <p>はじめの1ヶ月で、御社のサイトと同業他社を調べ、「どんな会社が、どんな困りごとで探しているか」を整理します。あわせて、数字を正しく見られるよう計測の設定を整えます。</p>
-                    <p>2ヶ月目からは、実際に検索されている言葉に合わせた記事を毎月公開。問い合わせフォームまでの導線も、並行して直していきます。</p>
-                    <p>毎月、数字を見て、翌月に何をするかを決めます。うまくいかなかった打ち手は、その時点で切り替えます。</p>
-                  </div>
+                  <h4 class="wg2-choose__subtitle">月40時間でできることの目安</h4>
+                  <ul class="wg2-hours">
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">SNS運用（Instagramなど）</p>
+                        <p class="wg2-hours__desc">投稿3本（フィード・リール）の企画・制作・投稿、反応の分析</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>16</strong>時間</p>
+                    </li>
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">広告運用</p>
+                        <p class="wg2-hours__desc">Meta・リスティング広告の設定・改善、週次の確認</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>10</strong>時間</p>
+                    </li>
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">SEOコンテンツ制作</p>
+                        <p class="wg2-hours__desc">業種別ページまたは記事1本の企画・キーワード設計・構成設計・執筆・公開後の分析</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>4</strong>時間</p>
+                    </li>
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">クリエイティブ制作</p>
+                        <p class="wg2-hours__desc">広告バナー・SNS用画像などの制作</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>5</strong>時間</p>
+                    </li>
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">Webサイトの導線改善</p>
+                        <p class="wg2-hours__desc">CTA・フォーム・内部リンクの改善、文言の修正</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>5</strong>時間</p>
+                    </li>
+                  </ul>
                   <p class="wg2-note">
-                    ※御社にお願いするのは、月に一度の打ち合わせだけです。<br>
-                    　記事を書くのも、サイトを直すのも、数字を見るのも私たちが行います。
+                    ※上記は配分の一例です。実際の配分は、毎月はじめの打ち合わせで御社と決めます。<br>
+                    　サイトと各施策の分析、翌月の改善案・施策のご提案、月次の打ち合わせは全プラン共通の業務のため、稼働時間の目安には含みません。
                   </p>
           </div>
         </div>
@@ -813,7 +840,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
       <dialog class="wg2-modal" id="wg2-modal-meeting" aria-labelledby="wg2-modal-meeting-title">
         <div class="wg2-modal__inner">
           <div class="wg2-modal__head">
-            <h3 class="wg2-modal__title" id="wg2-modal-meeting-title"><?php echo wg2_icon( 'briefcase' ); ?>商談プラン｜月50万円</h3>
+            <h3 class="wg2-modal__title" id="wg2-modal-meeting-title"><?php echo wg2_icon( 'briefcase' ); ?>プレミアムプラン｜月50万円</h3>
             <button type="button" class="wg2-modal__close" data-wg2-modal-close aria-label="閉じる"><?php echo wg2_icon( 'close' ); ?></button>
           </div>
           <div class="wg2-modal__body wg2-choose__body">
@@ -825,13 +852,41 @@ if ( ! function_exists( 'wg2_icon' ) ) {
                     <li>営業の人数は増やせない。会う相手の質を上げたい</li>
                   </ul>
 
-                  <h4 class="wg2-choose__subtitle">使い方のイメージ</h4>
-                  <div class="wg2-choose__flow">
-                    <p>はじめの1ヶ月で、問い合わせプランと同じ準備を進めながら、お持ちの名刺や、過去にお問い合わせいただいた会社を整理します。そのうえで、こちらから連絡を届けられる仕組みを用意します。</p>
-                    <p>2ヶ月目からは、一度接点を持った会社へ、定期的に役立つ情報をお届け。記事の公開とサイトの改善も、同時に進めます。</p>
-                    <p>届いた情報への反応から「いま関心が高まっている会社」を見つけ、営業の方へお渡しするタイミングをお伝えします。</p>
-                  </div>
-                  <p class="wg2-note">※営業が、動くべき相手だけに時間を使える形をつくります。</p>
+                  <h4 class="wg2-choose__subtitle">月80時間でできることの目安</h4>
+                  <ul class="wg2-hours">
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">スタンダードプランの内容</p>
+                        <p class="wg2-hours__desc">SNS・広告・SEOコンテンツ制作・クリエイティブ・導線改善</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>40</strong>時間</p>
+                    </li>
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">法人向けの追客メール</p>
+                        <p class="wg2-hours__desc">配信設計、月2本の文面作成、反応の確認、営業へのお渡し</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>15</strong>時間</p>
+                    </li>
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">メールマガジン・LINE配信</p>
+                        <p class="wg2-hours__desc">月2〜4本の企画・制作・配信・分析</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>15</strong>時間</p>
+                    </li>
+                    <li class="wg2-hours__item">
+                      <div class="wg2-hours__text">
+                        <p class="wg2-hours__name">SEO・SNS・導線改善の増量</p>
+                        <p class="wg2-hours__desc">記事を月2本（企画・設計・執筆・分析を含む）、投稿を月5本に。導線改善の範囲も広げます</p>
+                      </div>
+                      <p class="wg2-hours__time">約<strong>10</strong>時間</p>
+                    </li>
+                  </ul>
+                  <p class="wg2-note">
+                    ※上記は配分の一例です。実際の配分は、毎月はじめの打ち合わせで御社と決めます。<br>
+                    　サイトと各施策の分析、翌月の改善案・施策のご提案、月次の打ち合わせは全プラン共通の業務のため、稼働時間の目安には含みません。
+                  </p>
           </div>
         </div>
       </dialog>
