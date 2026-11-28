@@ -36,6 +36,9 @@ function will_redirects_file_map() {
 		'/blog/characteristics-of-companies-that-should-consider-ma-implementation/' => '/blog/ma-3points/', // blog
 		'/blog/marketing-mail-5points/' => '/blog/marketing-mail-ma/', // blog
 		'/blog/website-3steps/' => '/blog/website-inquiry-increase-btob/', // blog
+		'/blog/website-schedule/' => '/blog/sme-homepage-production-guide/', // blog
+		'/blog/build-a-better-website/' => '/blog/homepage-agency-selection-guide/', // blog
+		'/blog/outsourcing-trouble-prevention-ordering-tips/' => '/blog/website-7checkpoints/', // blog
 	);
 }
 
