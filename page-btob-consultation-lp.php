@@ -396,7 +396,7 @@ $bcl_hs_form_id   = 'ee8412aa-1e84-49a0-a1ca-739a3ccd0e7b';
       <div class="section__head section__head--tight" data-fade>
         <span class="eyebrow eyebrow--onDark">DIAGNOSIS</span>
         <h2 class="heading heading--onDark" data-section="diagnosis">Webサイト・ホームページ<br>マーケティングの無料診断・無料相談</h2>
-        <p class="section__lead section__lead--onDark">診断では、ホームページへの集客、サイト内の導線、問い合わせの受け皿という3点を見ていきます。いきなり相談するのは気が重い、という声もいただきます。まずは診断だけでもお試しください。</p>
+        <p class="section__lead section__lead--onDark">診断では、貴社の回答とWebサイトをもとに、現状・ボトルネック・改善の優先順位を整理します。いきなり相談するのは気が重い、という声もいただきます。まずは診断だけでもお試しください。</p>
       </div>
 
       <div class="s-diagnosis__cards">

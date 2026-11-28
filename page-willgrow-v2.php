@@ -900,7 +900,7 @@ if ( ! function_exists( 'wg2_icon' ) ) {
   <div class="wg2-sticky" id="wg2Sticky">
     <button class="wg2-sticky__close" id="wg2StickyClose" type="button" aria-label="閉じる">×</button>
     <p class="wg2-sticky__title"><?php echo wg2_icon( 'clipboard' ); ?><span>3問に答えるだけ。<br>無料でレポートをお送りします</span></p>
-    <p class="wg2-sticky__text">所要時間は約1分です。ホームページへの集客、サイト内の導線、問い合わせの受け皿という3点を見て、どこに手をつけるべきかをまとめます。</p>
+    <p class="wg2-sticky__text">所要時間は約1分です。貴社の回答とWebサイトをもとに、現状・ボトルネック・改善の優先順位をレポートにまとめてお送りします。</p>
     <ul class="wg2-sticky__features">
       <li>全3問</li>
       <li>約1分</li>

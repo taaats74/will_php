@@ -1095,7 +1095,7 @@
     </button>
     <div class="wsv2-float-cta__body">
       <p class="wsv2-float-cta__title">3問に答えるだけ。<br>無料でレポートをお送りします</p>
-      <p class="wsv2-float-cta__note">所要時間は約1分です。ホームページへの集客、サイト内の導線、問い合わせの受け皿という3点を見て、どこに手をつけるべきかをまとめます。</p>
+      <p class="wsv2-float-cta__note">所要時間は約1分です。貴社の回答とWebサイトをもとに、現状・ボトルネック・改善の優先順位をレポートにまとめてお送りします。</p>
       <ul class="wsv2-float-cta__features">
         <li>全3問</li>
         <li>約1分</li>

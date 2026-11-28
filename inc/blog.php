@@ -333,7 +333,7 @@ add_action( 'wp_footer', function () {
 			<svg viewBox="0 0 14 14" fill="none" aria-hidden="true" focusable="false"><path d="M1.5 1.5l11 11M12.5 1.5l-11 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
 		</button>
 		<p class="blog-float__title">3問に答えるだけ。<br>無料でレポートをお送りします</p>
-		<p class="blog-float__text">所要時間は約1分です。ホームページへの集客、サイト内の導線、問い合わせの受け皿という3点を見て、どこに手をつけるべきかをまとめます。</p>
+		<p class="blog-float__text">所要時間は約1分です。貴社の回答とWebサイトをもとに、現状・ボトルネック・改善の優先順位をレポートにまとめてお送りします。</p>
 		<ul class="blog-float__features">
 			<li>全3問</li>
 			<li>約1分</li>
