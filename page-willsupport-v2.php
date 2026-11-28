@@ -208,55 +208,26 @@
 
           <div class="wsv2-issue__section-head">
             <p class="wsv2-issue__eyebrow">ISSUE</p>
-            <h2 class="wsv2-issue__title wsv2-fade" data-section="issue">ウィルサポが解決する<br>Webサイトの6つの課題</h2>
+            <h2 class="wsv2-issue__title wsv2-fade" data-section="issue">こんなお悩みは<br class="wsv2-issue__title-br-sp">ありませんか</h2>
             <!-- <p class="wsv2-issue__lead">比較検討フェーズで選ばれないWebサイトには共通する特徴があり、<br>一つでも当てはまる場合は、ウィルサポがお役に立てる可能性があります。</p> -->
           </div>
 
-          <ul class="wsv2-issue__list">
-
-            <!-- カテゴリ1：入口の課題 -->
-            <li class="wsv2-issue__category">
-              <p class="wsv2-issue__category-label">入口の課題</p>
-            </li>
-
-            <li class="wsv2-issue__item">
-              <span class="wsv2-issue__marker" aria-hidden="true">01</span>
-              <p class="wsv2-issue__text">営業活動・展示会・紹介で接点を持った見込み客が、サイトを見て他社に流れてしまう</p>
-            </li>
-            <li class="wsv2-issue__item">
-              <span class="wsv2-issue__marker" aria-hidden="true">02</span>
-              <p class="wsv2-issue__text">SEO・広告・SNSで獲得したアクセスが、問い合わせにつながっていない</p>
-            </li>
-
-            <!-- カテゴリ2：構造の課題 -->
-            <li class="wsv2-issue__category">
-              <p class="wsv2-issue__category-label">構造の課題</p>
-            </li>
-
-            <li class="wsv2-issue__item">
-              <span class="wsv2-issue__marker" aria-hidden="true">03</span>
-              <p class="wsv2-issue__text">既存サイトが「会社案内」止まりで、比較検討の判断材料になっていない</p>
-            </li>
-            <li class="wsv2-issue__item">
-              <span class="wsv2-issue__marker" aria-hidden="true">04</span>
-              <p class="wsv2-issue__text">見た目は整っているが、問い合わせに繋がる設計になっていない</p>
-            </li>
-
-            <!-- カテゴリ3：運用の課題 -->
-            <li class="wsv2-issue__category">
-              <p class="wsv2-issue__category-label">運用の課題</p>
-            </li>
-
-            <li class="wsv2-issue__item">
-              <span class="wsv2-issue__marker" aria-hidden="true">05</span>
-              <p class="wsv2-issue__text">Web担当者が不在で、更新・改善にまで手が回らない</p>
-            </li>
-            <li class="wsv2-issue__item">
-              <span class="wsv2-issue__marker" aria-hidden="true">06</span>
-              <p class="wsv2-issue__text">公開後に何を見て改善すべきか分からず、更新が止まってしまう</p>
-            </li>
-
-          </ul>
+          <!-- ウィルグロー（.wg2-problem）と同じ作り。画像もウィルグローのものを使う -->
+          <div class="wsv2-problem">
+            <div class="wsv2-problem__visual">
+              <img src="<?php echo esc_url( will_asset_url( 'will-grow-v2-assets/images/problem.webp' ) ); ?>" alt="" width="900" height="1185" loading="lazy" decoding="async">
+            </div>
+            <div class="wsv2-problem__list">
+              <ul class="wsv2-checklist">
+                <li>展示会や紹介で出会った見込み客が、他社に流れる</li>
+                <li>SEO・広告・SNSのアクセスが、問い合わせにならない</li>
+                <li>サイトが「会社案内」止まりで、比較の材料にならない</li>
+                <li>見た目は整っているのに、問い合わせが来ない</li>
+                <li>Web担当がおらず、更新・改善に手が回らない</li>
+                <li>何を見て改善すべきか分からず、更新が止まっている</li>
+              </ul>
+            </div>
+          </div>
 
         </div>
       </div>
@@ -286,48 +257,42 @@
             <li class="wsv2-feature__card">
               <p class="wsv2-feature__card-num">01</p>
               <h3 class="wsv2-feature__card-title">営業構造から逆算した<br>Web戦略設計</h3>
-              <p class="wsv2-feature__card-text">「誰に・どのタイミングで・何を伝えるか」から逆算し、導線・構成・コンテンツを構築します。営業プロセスと連動させることで、比較検討されても選ばれる構造をWebサイトに実装します。</p>
-              <p class="wsv2-feature__card-benefit">→ 営業現場の属人化から脱却し、サイトが見込み客を育てる仕組みに変わります</p>
+              <p class="wsv2-feature__card-text">営業現場の属人化から脱却し、サイトが見込み客を育てる仕組みに変わります</p>
             </li>
 
             <!-- カード02：設計 -->
             <li class="wsv2-feature__card">
               <p class="wsv2-feature__card-num">02</p>
               <h3 class="wsv2-feature__card-title">比較検討で「選ばれる」<br>構成・導線設計</h3>
-              <p class="wsv2-feature__card-text">事業内容・強み・ターゲットを丁寧にヒアリングした上で、比較検討フェーズで選ばれるための構成・導線を一から設計します。見込み客に選ばれる理由を明確に伝えるWebサイトに仕上げます。</p>
-              <p class="wsv2-feature__card-benefit">→ 商談前の事前理解が深まり、受注率と商談の質が両方向上します</p>
+              <p class="wsv2-feature__card-text">商談前の事前理解が深まり、受注率と商談の質が両方向上します</p>
             </li>
 
             <!-- カード03：デザイン -->
             <li class="wsv2-feature__card">
               <p class="wsv2-feature__card-num">03</p>
               <h3 class="wsv2-feature__card-title">テンプレートに頼らない<br>フルオーダーデザイン</h3>
-              <p class="wsv2-feature__card-text">事業の専門性・強み・ターゲットに合わせたフルオーダーデザインで、「相談してみたい」と感じてもらえる第一印象を設計します。構造とデザインを連動させることで、比較検討フェーズで他社と差がつきます。</p>
-              <p class="wsv2-feature__card-benefit">→ 離脱率が下がり、伝えたい内容が届き、お問い合わせにつながるサイトになります</p>
+              <p class="wsv2-feature__card-text">離脱率が下がり、伝えたい内容が届き、お問い合わせにつながるサイトになります</p>
             </li>
 
             <!-- カード04：運用 -->
             <li class="wsv2-feature__card">
               <p class="wsv2-feature__card-num">04</p>
               <h3 class="wsv2-feature__card-title">公開後も止まらない<br>月額型の継続サポート</h3>
-              <p class="wsv2-feature__card-text">公開して終わりではなく、月額内でテキスト修正・画像変更・情報更新に継続対応します（目安：月2回）。サーバー・ドメイン管理や保守対応も込みのため、社内にWeb担当がいなくても安心して運用いただけます。</p>
-              <p class="wsv2-feature__card-benefit">→ 社内にWeb担当を置かずとも、運用が止まらず成果が積み上がり続けます</p>
+              <p class="wsv2-feature__card-text">社内にWeb担当を置かずとも、運用が止まらず成果が積み上がり続けます</p>
             </li>
 
             <!-- カード05：伴走 -->
             <li class="wsv2-feature__card">
               <p class="wsv2-feature__card-num">05</p>
               <h3 class="wsv2-feature__card-title">BtoB企業特化の<br>伴走支援</h3>
-              <p class="wsv2-feature__card-text">営業の属人化・紹介依存・価格競争などの課題を整理し、Webサイトを集客施策全体の中でどう位置づけるかから設計します。サイト単体ではなく、SEO・広告・営業活動と連動した全体設計をご提案します。</p>
-              <p class="wsv2-feature__card-benefit">→ Webサイト単体の悩みではなく、集客・営業の構造課題そのものが解きほぐされます</p>
+              <p class="wsv2-feature__card-text">Webサイト単体の悩みではなく、集客・営業の構造課題そのものが解きほぐされます</p>
             </li>
 
             <!-- カード06：料金 -->
             <li class="wsv2-feature__card">
               <p class="wsv2-feature__card-num">06</p>
               <h3 class="wsv2-feature__card-title">契約期間の縛りなしの<br>月額サブスク</h3>
-              <p class="wsv2-feature__card-text">大きな一括制作費をまとめて支払うモデルではなく、長期継続を前提とした月額設計。契約期間の縛りもないため、比較検討の心理的ハードルを下げ、必要な期間だけご活用いただけます。</p>
-              <p class="wsv2-feature__card-benefit">→ 大きな経営判断ではなく通常の月次経費として、Web投資のハードルが下がります</p>
+              <p class="wsv2-feature__card-text">大きな経営判断ではなく通常の月次経費として、Web投資のハードルが下がります</p>
             </li>
 
           </ul>
@@ -349,33 +314,29 @@
             <h2 class="wsv2-who-for__title wsv2-fade" data-section="who-for">こんな企業様に向いています</h2>
           </div>
 
-          <ul class="wsv2-who-for__list">
-
-            <li class="wsv2-who-for__item">
-              <h3 class="wsv2-who-for__item-title">Webサイトを、<span class="wsv2-who-for__mark">集客施策の受け皿</span>として<br>機能させたい</h3>
-            </li>
-
-            <li class="wsv2-who-for__item">
-              <h3 class="wsv2-who-for__item-title">展示会・紹介で接点を持った見込み客に<br><span class="wsv2-who-for__mark">「選ばれる」状態</span>を作りたい</h3>
-            </li>
-
-            <li class="wsv2-who-for__item">
-              <h3 class="wsv2-who-for__item-title">既存サイトが「会社案内」止まりで<br><span class="wsv2-who-for__mark">比較検討材料</span>になっていない</h3>
-            </li>
-
-            <li class="wsv2-who-for__item">
-              <h3 class="wsv2-who-for__item-title">Webサイトから<span class="wsv2-who-for__mark">お問い合わせやリードを獲得</span>していきたい</h3>
-            </li>
-
-            <li class="wsv2-who-for__item">
-              <h3 class="wsv2-who-for__item-title"><span class="wsv2-who-for__mark">営業活動と連動</span>したWebサイトに<br>作り直したい</h3>
-            </li>
-
-            <li class="wsv2-who-for__item">
-              <h3 class="wsv2-who-for__item-title">社内にWeb専任担当がおらず<br><span class="wsv2-who-for__mark">運用まで任せたい</span></h3>
-            </li>
-
-          </ul>
+          <div class="wsv2-whofor-cards">
+            <article class="wsv2-whofor-card">
+              <div class="wsv2-whofor-card__visual">
+                <img src="<?php echo esc_url( will_asset_url( 'will-grow-v2-assets/images/why-01.webp' ) ); ?>" alt="" width="1200" height="1496" loading="lazy" decoding="async">
+              </div>
+              <span class="wsv2-whofor-card__num">1</span>
+              <p class="wsv2-whofor-card__text">Webサイトを<span class="wsv2-whofor-card__mark">集客施策の受け皿</span>として機能させ、<span class="wsv2-whofor-card__mark">お問い合わせやリードを獲得</span>していきたい。</p>
+            </article>
+            <article class="wsv2-whofor-card">
+              <div class="wsv2-whofor-card__visual">
+                <img src="<?php echo esc_url( will_asset_url( 'will-grow-v2-assets/images/why-02.webp' ) ); ?>" alt="" width="1200" height="1107" loading="lazy" decoding="async">
+              </div>
+              <span class="wsv2-whofor-card__num">2</span>
+              <p class="wsv2-whofor-card__text">既存サイトが「会社案内」止まりで<span class="wsv2-whofor-card__mark">比較検討の材料</span>にならず、展示会・紹介で出会った見込み客に<span class="wsv2-whofor-card__mark">「選ばれる」状態</span>を作りたい。</p>
+            </article>
+            <article class="wsv2-whofor-card">
+              <div class="wsv2-whofor-card__visual">
+                <img src="<?php echo esc_url( will_asset_url( 'will-grow-v2-assets/images/why-03.webp' ) ); ?>" alt="" width="1200" height="1205" loading="lazy" decoding="async">
+              </div>
+              <span class="wsv2-whofor-card__num">3</span>
+              <p class="wsv2-whofor-card__text"><span class="wsv2-whofor-card__mark">営業活動と連動</span>したWebサイトに作り直し、社内にWeb専任担当がいなくても<span class="wsv2-whofor-card__mark">運用まで任せたい</span>。</p>
+            </article>
+          </div>
 
         </div>
       </div>

@@ -810,7 +810,8 @@ html {
 .wsv2-concept__title-br-sp,
 .wsv2-compare__title-br-sp,
 .wsv2-cta__title-br-sp,
-.wsv2-reason__title-br-sp {
+.wsv2-reason__title-br-sp,
+.wsv2-issue__title-br-sp {
   display: none;
 }
 
@@ -1073,7 +1074,7 @@ html {
    ============================================ */
 
 .wsv2-who-for {
-  background: #28849c;
+  background: #ffffff;
   padding: 110px 0;
 }
 
@@ -1094,7 +1095,7 @@ html {
   font-weight: bold;
   letter-spacing: 0.2em;
   opacity: 0.3;
-  color: #ffffff;
+  color: var(--wsv2-primary);
   text-transform: uppercase;
   margin-bottom: 16px;
 }
@@ -1102,7 +1103,7 @@ html {
 .wsv2-who-for__title {
   font-size: 30px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--wsv2-heading);
   line-height: 1.65;
   letter-spacing: 0.02em;
 }
@@ -1161,6 +1162,94 @@ html {
   font-size: 16px;
   color: #333333;
   line-height: 1.9;
+}
+
+/* こんな企業様に向いています：3カード（ウィルグロー「ここが違う」と同じデザイン） */
+.wsv2-whofor-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.wsv2-whofor-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #C0D5D8;
+  border-radius: 20px;
+  box-shadow: 0 22px 44px -34px #17394a;
+  padding: 44px 26px 32px;
+}
+
+.wsv2-whofor-card__visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 210px;
+  margin: 0 0 20px;
+}
+
+.wsv2-whofor-card__visual img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: saturate(0.6);
+  opacity: 0.92;
+}
+
+.wsv2-whofor-card__num {
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #28849D, #7CC1C9);
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow: 0 10px 20px -12px #17394a;
+}
+
+.wsv2-whofor-card__text {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333333;
+  line-height: 2;
+  text-align: left;
+}
+
+.wsv2-whofor-card__mark {
+  background: linear-gradient(transparent 58%, rgba(240, 231, 78, 0.75) 58%);
+  font-weight: 700;
+  padding: 0 0.08em;
+}
+
+@media (max-width: 899px) {
+  .wsv2-whofor-cards {
+    grid-template-columns: 1fr;
+    gap: 46px;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  .wsv2-whofor-card {
+    padding: 40px 24px 30px;
+  }
+
+  .wsv2-whofor-card__visual {
+    height: 190px;
+  }
 }
 
 /* ============================================
@@ -2569,6 +2658,95 @@ html {
   }
 }
 
+/* こんなお悩みはありませんか（ウィルグロー .wg2-problem / .wg2-checklist と同じ見た目） */
+.wsv2-problem {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+}
+
+.wsv2-problem__visual img {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin-inline: auto;
+}
+
+.wsv2-problem__list {
+  min-width: 0;
+}
+
+.wsv2-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.wsv2-checklist li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 74px;
+  padding: 16px 20px 16px 58px;
+  background: #FFFFFF;
+  border-radius: 999px;
+  box-shadow: 0 14px 30px -26px #17394a;
+  font-weight: 700;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  color: #17394A;
+}
+
+.wsv2-checklist li::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  border: 2px solid #28849D;
+  border-radius: 5px;
+  background: #FFFFFF;
+}
+
+.wsv2-checklist li::after {
+  content: "";
+  position: absolute;
+  left: 26px;
+  top: 50%;
+  width: 9px;
+  height: 15px;
+  transform: translateY(-60%) rotate(45deg);
+  border-right: 3px solid #28849D;
+  border-bottom: 3px solid #28849D;
+}
+
+@media (min-width: 900px) {
+  .wsv2-problem {
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .wsv2-checklist {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 20px;
+  }
+
+  .wsv2-checklist li {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 899px) {
+  .wsv2-problem__visual img {
+    width: 66%;
+  }
+}
+
 @media (max-width: 1024px) {
   /* header */
   .wsv2-header .container {
@@ -3129,7 +3307,8 @@ html {
   .wsv2-concept__title-br-sp,
   .wsv2-compare__title-br-sp,
   .wsv2-cta__title-br-sp,
-  .wsv2-reason__title-br-sp {
+  .wsv2-reason__title-br-sp,
+  .wsv2-issue__title-br-sp {
     display: block;
   }
 
