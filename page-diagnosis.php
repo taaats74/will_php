@@ -17,7 +17,7 @@ get_header();
 <?php
 get_template_part( 'template-parts/page-hero', null, [
   'en'    => 'DIAGNOSIS',
-  'title' => 'BtoBマーケティング<br>どこから改善すべきかが<br class="sp">わかる無料診断',
+  'title' => 'BtoBマーケティング<br>問い合わせ獲得の改善点が<br class="sp">わかる無料診断',
   'lead'  => '貴社の回答とWebサイトをもとに、<br class="sp">現状の課題・改善すべきポイント・効果的な施策を<br>レポートにまとめてお送りします。',
   'badge' => '約1分・3問で完了',
 ] );
