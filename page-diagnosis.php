@@ -18,7 +18,7 @@ get_header();
 get_template_part( 'template-parts/page-hero', null, [
   'en'    => 'DIAGNOSIS',
   'title' => 'BtoBマーケティング<br>どこから改善すべきかが<br class="sp">わかる無料診断',
-  'lead'  => '貴社の回答とWebサイトをもとに、<br class="sp">現状・ボトルネック・改善の優先順位を<br>レポートにまとめてお送りします。',
+  'lead'  => '貴社の回答とWebサイトをもとに、<br class="sp">現状の課題・改善すべきポイント・効果的な施策を<br>レポートにまとめてお送りします。',
   'badge' => '約1分・3問で完了',
 ] );
 ?>
@@ -32,17 +32,17 @@ get_template_part( 'template-parts/page-hero', null, [
         <ol class="page-diagnosis__report">
           <li class="page-diagnosis__report-item">
             <span class="page-diagnosis__report-num">01</span>
-            <h3 class="page-diagnosis__report-title">現在地</h3>
-            <p class="page-diagnosis__report-text">現在の集客・見込み客獲得・商談化の状況を整理</p>
+            <h3 class="page-diagnosis__report-title">現状の課題</h3>
+            <p class="page-diagnosis__report-text">集客・見込み客獲得・商談化のどこに課題があるかを整理</p>
           </li>
           <li class="page-diagnosis__report-item">
             <span class="page-diagnosis__report-num">02</span>
-            <h3 class="page-diagnosis__report-title">ボトルネック</h3>
+            <h3 class="page-diagnosis__report-title">改善すべきポイント</h3>
             <p class="page-diagnosis__report-text">成果につながりにくい要因と、改善できるポイントを整理</p>
           </li>
           <li class="page-diagnosis__report-item">
             <span class="page-diagnosis__report-num">03</span>
-            <h3 class="page-diagnosis__report-title">最優先すべき一手</h3>
+            <h3 class="page-diagnosis__report-title">効果的な施策</h3>
             <p class="page-diagnosis__report-text">現状を踏まえ、最も優先して取り組むべきことを提示</p>
           </li>
         </ol>
