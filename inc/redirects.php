@@ -39,6 +39,7 @@ function will_redirects_file_map() {
 		'/blog/website-schedule/' => '/blog/sme-homepage-production-guide/', // blog
 		'/blog/build-a-better-website/' => '/blog/homepage-agency-selection-guide/', // blog
 		'/blog/outsourcing-trouble-prevention-ordering-tips/' => '/blog/website-7checkpoints/', // blog
+		'/blog/lead-kakutoku/' => '/blog/btob-lead-kakutoku-guide/', // blog
 	);
 }
 

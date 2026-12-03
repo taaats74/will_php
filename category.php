@@ -19,6 +19,8 @@ get_template_part( 'template-parts/page-hero', null, [
 <section class="blog-archive">
 	<div class="blog-container">
 		<?php will_blog_category_nav( $will_blog_cat ? (int) $will_blog_cat->term_id : 0 ); ?>
+		<?php will_blog_order_nav(); ?>
+		<?php will_blog_search_form(); ?>
 
 		<?php if ( have_posts() ) : ?>
 			<div class="blog-grid">

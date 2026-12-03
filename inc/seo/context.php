@@ -149,7 +149,8 @@ function will_seo_canonical_url() {
 	$paged = (int) get_query_var( 'paged' );
 	if ( is_home() || is_post_type_archive() || is_tax() || is_category() || is_tag() ) {
 		if ( $paged > 1 ) {
-			return get_pagenum_link( $paged );
+			// get_pagenum_link() は URL のクエリ（?orderby=popular など）を残すため外す（2026-11-27）
+			return strtok( get_pagenum_link( $paged, false ), '?' );
 		}
 		if ( is_home() ) {
 			return get_permalink( (int) get_option( 'page_for_posts' ) );

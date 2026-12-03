@@ -80,10 +80,149 @@ add_filter( 'term_link', function ( $link, $term, $taxonomy ) {
 
 // 1ページあたりの件数
 add_action( 'pre_get_posts', function ( WP_Query $query ) {
-	if ( ! is_admin() && $query->is_main_query() && ( $query->is_home() || $query->is_category() ) ) {
+	if ( ! is_admin() && $query->is_main_query() && ( $query->is_home() || $query->is_category() || ( $query->is_search() && 'post' === $query->get( 'post_type' ) ) ) ) {
 		$query->set( 'posts_per_page', WILL_BLOG_PER_PAGE );
 	}
 } );
+
+/* =========================================================================
+ * 人気順（?orderby=popular）。設計は will-site-system の docs/pages/blog-list-design.md
+ *
+ * 並びはブログ側（willblog-system）が GA4 の表示回数から出し、option「willblog_popular_order」の
+ * 'order'（投稿IDの配列）に週1回保存する。テーマは読んで並べるだけ（書き込まない）。
+ * 古くなっても新着順へ自動で戻さない（2026-11-27 決定）。
+ * ========================================================================= */
+
+/**
+ * 人気順の並び（公開中の投稿IDを、並びの順 → 並びに無いものは新しい順）。並びが無ければ空
+ *
+ * @return int[]
+ */
+function will_blog_popular_ids() {
+	static $ids = null;
+	if ( null !== $ids ) {
+		return $ids;
+	}
+	$option = get_option( 'willblog_popular_order' );
+	$order  = ( is_array( $option ) && ! empty( $option['order'] ) && is_array( $option['order'] ) )
+		? array_values( array_unique( array_map( 'intval', $option['order'] ) ) )
+		: [];
+	if ( ! $order ) {
+		return $ids = [];
+	}
+	$published = get_posts( [
+		'post_type'        => 'post',
+		'post_status'      => 'publish',
+		'posts_per_page'   => -1,
+		'orderby'          => 'date',
+		'order'            => 'DESC',
+		'fields'           => 'ids',
+		'no_found_rows'    => true,
+		'suppress_filters' => true,
+	] );
+	$published = array_map( 'intval', $published );
+	$ranked    = array_values( array_intersect( $order, $published ) );
+	$rest      = array_values( array_diff( $published, $ranked ) );
+	return $ids = array_merge( $ranked, $rest );
+}
+
+/**
+ * 表示中の一覧が人気順か（?orderby=popular で、並びがあるとき）
+ */
+function will_blog_is_popular() {
+	// pre_get_posts で orderby を post__in に書き換えるため、orderby ではなく印で判定する
+	return (bool) get_query_var( 'will_blog_popular' );
+}
+
+add_action( 'pre_get_posts', function ( WP_Query $query ) {
+	if ( is_admin() || ! $query->is_main_query() || ! ( $query->is_home() || $query->is_category() ) ) {
+		return;
+	}
+	if ( 'popular' !== $query->get( 'orderby' ) ) {
+		return;
+	}
+	$ids = will_blog_popular_ids();
+	if ( ! $ids ) {
+		// 並びが無いときは新着順（orderby=popular は WordPress が知らない値なので外す）
+		$query->set( 'orderby', 'date' );
+		return;
+	}
+	$query->set( 'post__in', $ids );
+	$query->set( 'orderby', 'post__in' );
+	$query->set( 'ignore_sticky_posts', true );
+	$query->set( 'will_blog_popular', 1 );
+}, 20 );
+
+/**
+ * 「新着順｜人気順」の切り替え。並びが無いときは出さない
+ */
+function will_blog_order_nav() {
+	if ( ! will_blog_popular_ids() ) {
+		return;
+	}
+	$base    = is_category() ? get_term_link( get_queried_object() ) : get_permalink( (int) get_option( 'page_for_posts' ) );
+	if ( is_wp_error( $base ) || ! $base ) {
+		return;
+	}
+	$popular = will_blog_is_popular();
+	$items   = [
+		[ '新着順', $base, ! $popular ],
+		[ '人気順', add_query_arg( 'orderby', 'popular', $base ), $popular ],
+	];
+	echo '<nav class="blog-order" aria-label="並び順"><ul>';
+	foreach ( $items as $item ) {
+		printf(
+			'<li><a href="%s"%s>%s</a></li>',
+			esc_url( $item[1] ),
+			$item[2] ? ' aria-current="page"' : '',
+			esc_html( $item[0] )
+		);
+	}
+	echo '</ul></nav>';
+}
+
+/* =========================================================================
+ * ブログ記事の検索（/?s=語&post_type=post）。設計は will-site-system の docs/pages/blog-list-design.md §7
+ *
+ * post_type=post の付いた検索だけをブログの検索として扱い、search.php で記事カードを出す。
+ * それ以外の /?s= は今までどおり（search.php が index.php と同じ出し方をする）。
+ * 検索結果ページは noindex（inc/seo/context.php）。計測は GA4 の拡張計測（view_search_results）に任せる。
+ * ========================================================================= */
+
+/**
+ * 表示中のページがブログの検索結果か
+ */
+function will_blog_is_post_search() {
+	return is_search() && 'post' === get_query_var( 'post_type' );
+}
+
+/**
+ * ブログ記事の検索の入力欄（記事一覧・検索結果ページ）
+ */
+function will_blog_search_form() {
+	$value = will_blog_is_post_search() ? get_search_query() : '';
+	?>
+	<form class="blog-search" role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
+		<label class="blog-search__label" for="blog-search-input">ブログ記事を検索</label>
+		<input class="blog-search__input" id="blog-search-input" type="search" name="s" value="<?php echo esc_attr( $value ); ?>" placeholder="キーワードで記事を探す" required>
+		<input type="hidden" name="post_type" value="post">
+		<button class="blog-search__btn" type="submit">検索</button>
+	</form>
+	<?php
+}
+
+/**
+ * 検索で1件も当たらなかったときに出す記事（人気順の上位。並びが無ければ新しい順）
+ *
+ * @return WP_Post[]
+ */
+function will_blog_fallback_posts( $count = 6 ) {
+	$ids = array_slice( will_blog_popular_ids(), 0, $count );
+	if ( $ids ) {
+		return get_posts( [ 'post__in' => $ids, 'orderby' => 'post__in', 'posts_per_page' => $count, 'ignore_sticky_posts' => true, 'no_found_rows' => true ] );
+	}
+	return get_posts( [ 'posts_per_page' => $count, 'no_found_rows' => true ] );
+}
 
 /* =========================================================================
  * リダイレクト（統合前のブログで設定していたもの。option「will_redirects」：旧パス → 新パス）
@@ -198,7 +337,7 @@ add_shortcode( 'post_link', function ( $atts ) {
  * ========================================================================= */
 
 add_action( 'wp_enqueue_scripts', function () {
-	if ( is_home() || is_category() || is_singular( 'post' ) ) {
+	if ( is_home() || is_category() || is_singular( 'post' ) || will_blog_is_post_search() ) {
 		$path = get_template_directory() . '/blog-assets/blog.css';
 		wp_enqueue_style( 'will-blog', get_template_directory_uri() . '/blog-assets/blog.css', [ 'style_css' ], filemtime( $path ) );
 	}
@@ -323,7 +462,7 @@ function will_blog_cta( $post ) {
  * PC：画面右下のカード／SP：画面下のバー。× で閉じるとそのタブを開いている間は出さない。
  */
 add_action( 'wp_footer', function () {
-	if ( ! ( is_home() || is_category() || is_singular( 'post' ) ) ) {
+	if ( ! ( is_home() || is_category() || is_singular( 'post' ) || will_blog_is_post_search() ) ) {
 		return;
 	}
 	$url = home_url( '/diagnosis/' );
