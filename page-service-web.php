@@ -473,7 +473,7 @@ get_template_part( 'template-parts/page-hero', null, [
             <tbody>
               <tr>
                 <th>初期費用</th>
-                <td>70〜120万円</td>
+                <td>70万円〜</td>
                 <td>100,000円</td>
               </tr>
               <tr>

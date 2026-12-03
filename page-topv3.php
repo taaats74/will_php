@@ -8,7 +8,7 @@
   <?php get_header('top'); ?>
 
   <div class="loading-container">
-    <section class="page-topv3-fv pc">
+    <section class="page-topv3-fv pc" data-section="fv" data-cta-position="fv">
       <div class="container">
         <div class="wrapper">
           <header class="page-topv3-header">
@@ -49,7 +49,7 @@
                 <svg viewBox="0 0 14 14" fill="none" aria-hidden="true" focusable="false"><path d="M1.5 1.5l11 11M12.5 1.5l-11 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               </button>
               <h3 class="fv-cta-panel-title">3問に答えるだけ。<br>無料でレポートをお送りします</h3>
-              <p class="fv-cta-panel-text">所要時間は約1分です。貴社の回答とWebサイトをもとに、現状・ボトルネック・改善の優先順位をレポートにまとめてお送りします。</p>
+              <p class="fv-cta-panel-text">所要時間は約1分です。貴社の回答とWebサイトをもとに、現状の課題・改善すべきポイント・効果的な施策をレポートにまとめてお送りします。</p>
               <ul class="fv-cta-panel-features">
                 <li>全3問</li>
                 <li>約1分</li>
@@ -63,7 +63,7 @@
       </div>
     </section>
 
-    <section class="page-topv3-fv-sp sp">
+    <section class="page-topv3-fv-sp sp" data-section="fv" data-cta-position="fv">
       <div class="container">
         <div class="wrapper">
           <div class="fv-sp-visual">
@@ -91,7 +91,7 @@
       </div>
     </section>
 
-    <section class="page-topv3-issue">
+    <section class="page-topv3-issue" data-section="issue" data-cta-position="issue">
       <div class="container">
         <div class="wrapper">
           <div class="issue-header">
@@ -146,7 +146,7 @@
       </div>
     </section>
 
-    <section class="page-topv3-concept" id="concept">
+    <section class="page-topv3-concept" id="concept" data-section="concept" data-cta-position="concept">
       <div class="container">
         <div class="wrapper">
 
@@ -303,7 +303,7 @@
       </div>
     </section> -->
 
-    <section class="page-topv3-mainproduct" id="mainproduct">
+    <section class="page-topv3-mainproduct" id="mainproduct" data-section="mainproduct" data-cta-position="mainproduct">
       <div class="container">
         <div class="wrapper">
 
@@ -547,7 +547,7 @@
       </div>
     </section> -->
 
-    <section class="page-topv3-diagnosis" id="diagnosis-banner">
+    <section class="page-topv3-diagnosis" id="diagnosis-banner" data-section="diagnosis" data-cta-position="diagnosis">
       <div class="container">
 
         <div class="diagnosis-section-head">
@@ -560,7 +560,7 @@
 
         <div class="diagnosis-panel animation-target to-up">
           <h3 class="diagnosis-panel-title">3問に答えるだけ。<br>無料でレポートをお送りします</h3>
-          <p class="diagnosis-panel-text">所要時間は約1分です。貴社の回答とWebサイトをもとに、<br>現状・ボトルネック・改善の優先順位をレポートにまとめてお送りします。</p>
+          <p class="diagnosis-panel-text">所要時間は約1分です。貴社の回答とWebサイトをもとに、<br>現状の課題・改善すべきポイント・効果的な施策をレポートにまとめてお送りします。</p>
           <ul class="diagnosis-features">
             <li>全3問</li>
             <li>約1分</li>
@@ -572,7 +572,7 @@
       </div>
     </section>
 
-    <section class="page-topv3-ebook" id="ebook">
+    <section class="page-topv3-ebook" id="ebook" data-section="ebook" data-cta-position="ebook">
       <div class="container">
         <div class="wrapper">
 
@@ -759,7 +759,7 @@
     </section>
     <?php endif; ?>
 
-    <section class="page-topv3-works" id="works">
+    <section class="page-topv3-works" id="works" data-section="works" data-cta-position="works">
       <div class="container">
         <div class="wrapper">
 
@@ -779,6 +779,30 @@
               // 制作実績(page-works.php と同じハードコード配列形式・トップは厳選6件)
               $topv3_works_items = [
                 [
+                  'name' => '一般社団法人福岡ビジネスイノベーション協会様',
+                  'url'  => 'https://fukuokabia.com/',
+                  'img'  => 'fukuokabia.webp',
+                  'tag'  => 'BtoB',
+                ],
+                [
+                  'name' => '崎永建設株式会社様',
+                  'url'  => 'https://sakinagakensetsu.jp/',
+                  'img'  => 'sakinaga.webp',
+                  'tag'  => '建設',
+                ],
+                [
+                  'name' => '株式会社ぜに屋本店様',
+                  'url'  => 'https://zeniya-recruit.com/',
+                  'img'  => 'zeniya.webp',
+                  'tag'  => '採用',
+                ],
+                [
+                  'name' => '株式会社HAKAchu Studio様',
+                  'url'  => 'https://hakachu.com/',
+                  'img'  => 'hakachu.webp',
+                  'tag'  => 'BtoB',
+                ],
+                [
                   'name' => 'ジャパンマーベラス様',
                   'url'  => 'https://japanmarvelous.com/',
                   'img'  => 'marvelous.webp',
@@ -788,30 +812,6 @@
                   'name' => '株式会社システムライン様',
                   'url'  => 'https://systemline.jp/',
                   'img'  => 'systemline.webp',
-                  'tag'  => 'BtoB',
-                ],
-                [
-                  'name' => '株式会社Mr財務屋様',
-                  'url'  => 'https://mrzaimuya.com/',
-                  'img'  => 'mrzaimuya.webp',
-                  'tag'  => '税務・財務',
-                ],
-                [
-                  'name' => '村岡測量登記事務所様',
-                  'url'  => 'https://muraoka-touki.com/',
-                  'img'  => 'muraoka.webp',
-                  'tag'  => '士業',
-                ],
-                [
-                  'name' => '株式会社GRIT様',
-                  'url'  => 'https://gritcoco-realestate.com/',
-                  'img'  => 'grit.webp',
-                  'tag'  => '不動産',
-                ],
-                [
-                  'name' => '株式会社Lily様',
-                  'url'  => 'https://lilyproductionjp.com/',
-                  'img'  => 'lily.webp',
                   'tag'  => 'BtoB',
                 ],
               ];
@@ -849,7 +849,7 @@
       </div>
     </section>
 
-    <section class="page-topv3-blog">
+    <section class="page-topv3-blog" data-section="blog" data-cta-position="blog">
       <div class="container">
         <div class="wrapper">
           <div class="sticky">
@@ -950,7 +950,7 @@
       </div>
     </section>
 
-    <section class="page-topv3-about">
+    <section class="page-topv3-about" data-section="about" data-cta-position="about">
       <div class="container">
         <div class="wrapper">
           <div class="content-wrapper animation-target to-up">
@@ -1017,7 +1017,7 @@ PHPコメントアウトで温存する。
     </section>
 */ ?>
 
-    <section class="page-topv3-contact-v5" id="contact">
+    <section class="page-topv3-contact-v5" id="contact" data-section="contact" data-cta-position="contact">
       <div class="container">
         <div class="wrapper">
 

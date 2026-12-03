@@ -54,10 +54,31 @@ get_template_part( 'template-parts/page-hero', null, [
       <h2>第7条(個人情報の利用停止等)</h2>
       <p>当人は、本人から、個人情報が、利用目的の範囲を超えて取り扱われているという理由、または不正の手段により取得されたものであるという理由により、その利用の停止または消去(以下、「利用停止等」といいます。)を求められた場合には、遅滞なく必要な調査を行い、請求に応じる必要があると判断した場合には、遅滞なく、当該個人情報の利用停止等を行います。<br>ただし、利用停止等に多額の費用を有する場合その他利用停止等を行うことが困難な場合であって、ユーザーの権利利益を保護するために必要なこれに代わるべき措置をとれる場合は、この代替策を講じるものとします。<br>当人は、前項の規定に基づき利用停止等を行った場合、または利用停止等を行わない旨の決定をしたときは、遅滞なく、これをユーザーに通知します。</p>
 
-      <h2>第8条(本方針の変更)</h2>
+      <h2>第8条(Cookie等の利用およびアクセス解析・広告配信について)</h2>
+      <p>1. 当人のウェブサイトでは、サイトの利用状況の把握、サービスの改善、広告の配信と効果の測定のため、Cookie(クッキー)およびこれに類する技術(ピクセルタグ等)を利用しています。これにより取得する情報には、閲覧したページ、閲覧日時、参照元、ご利用の端末・ブラウザの種類、IPアドレス等が含まれます。これらの情報だけで特定の個人を識別することはありません。</p>
+      <p>2. 当人は、次の外部事業者のツールを利用しています。各ツールにより、上記の情報が各事業者に送信され、各事業者のプライバシーポリシーに従って取り扱われます。</p>
+      <ul>
+        <li>Google LLC が提供する「Google アナリティクス」「Google タグマネージャー」</li>
+        <li>HubSpot, Inc. が提供する「HubSpot」</li>
+        <li>Meta Platforms, Inc. が提供する「Meta ピクセル」(Facebook・Instagram 等での広告の配信および効果の測定に利用します)</li>
+      </ul>
+      <p>3. 各事業者による情報の取扱いについては、以下をご確認ください。</p>
+      <ul>
+        <li>Google:<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
+        <li>HubSpot:<a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener">https://legal.hubspot.com/privacy-policy</a></li>
+        <li>Meta:<a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">https://www.facebook.com/privacy/policy/</a></li>
+      </ul>
+      <p>4. Cookie の利用は、ブラウザの設定により拒否または削除することができます。また、以下の方法で各ツールによる情報の利用を停止することができます。なお、Cookie を無効にした場合、本サイトの一部の機能がご利用いただけない場合があります。</p>
+      <ul>
+        <li>Google アナリティクス:Google アナリティクス オプトアウト アドオン(<a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">https://tools.google.com/dlpage/gaoptout</a>)</li>
+        <li>Google の広告:マイ アド センター(<a href="https://myadcenter.google.com/" target="_blank" rel="noopener">https://myadcenter.google.com/</a>)</li>
+        <li>Meta の広告:他のビジネスからのアクティビティ情報に基づく表示の調整(<a href="https://www.facebook.com/help/568137493302217" target="_blank" rel="noopener">https://www.facebook.com/help/568137493302217</a>)</li>
+      </ul>
+
+      <h2>第9条(本方針の変更)</h2>
       <p>本方針の内容は変更されることがあります。<br>変更後の本方針については、当人が別途定める場合を除いて、当サイトに掲載した時から効力を生じるものとします。</p>
 
-      <h2>第9条(お問い合わせ窓口)</h2>
+      <h2>第10条(お問い合わせ窓口)</h2>
       <p>本ポリシーに関するお問い合わせは、下記の窓口までお願いいたします。</p>
 
       <div class="corp-info">
